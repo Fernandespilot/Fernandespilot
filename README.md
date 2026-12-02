@@ -104,8 +104,8 @@
 ## 📊 Estatísticas no GitHub
 
 <div align="center">
-  <img height="150em" src="https://github-readme-stats.vercel.app/api?username=Fernandespilot&show_icons=true&theme=radical&include_all_commits=true&count_private=true" alt="Estatísticas do GitHub" />
-  <img height="150em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Fernandespilot&layout=compact&theme=radical&langs_count=10" alt="Linguagens mais usadas" />
+  <img height="150em" src="https://raw.githubusercontent.com/Fernandespilot/Fernandespilot/cards/stats.svg" alt="Estatísticas do GitHub" />
+  <img height="150em" src="https://raw.githubusercontent.com/Fernandespilot/Fernandespilot/cards/linguagens.svg" alt="Linguagens mais usadas" />
 </div>
 
 <div align="center">
@@ -117,7 +117,7 @@
 ## 🏆 Conquistas do GitHub
 
 <div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Fernandespilot&theme=radical&no-frame=true&no-bg=false&margin-w=4&row=2&column=4" alt="GitHub Trophies" />
+  <img src="https://raw.githubusercontent.com/Fernandespilot/Fernandespilot/cards/trofeus.svg" alt="Troféus do GitHub" />
 </div>
 
 ---
@@ -125,7 +125,7 @@
 ## 📈 Atividade no GitHub
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Fernandespilot&theme=radical&area=true&hide_border=true" alt="Contribution Graph" />
+  <img src="https://raw.githubusercontent.com/Fernandespilot/Fernandespilot/cards/atividade.svg" alt="Gráfico de contribuições" />
 </div>
 
 ---
@@ -134,16 +134,16 @@
 
 <div align="center">
   <a href="https://github.com/Fernandespilot/RLC_COM_IA">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Fernandespilot&repo=RLC_COM_IA&theme=radical" />
+    <img src="https://raw.githubusercontent.com/Fernandespilot/Fernandespilot/cards/repo-RLC_COM_IA.svg" />
   </a>
   <a href="https://github.com/Fernandespilot/compiladores-py">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Fernandespilot&repo=compiladores-py&theme=radical" />
+    <img src="https://raw.githubusercontent.com/Fernandespilot/Fernandespilot/cards/repo-compiladores-py.svg" />
   </a>
   <a href="https://github.com/Fernandespilot/CriptografiaRSA">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Fernandespilot&repo=CriptografiaRSA&theme=radical" />
+    <img src="https://raw.githubusercontent.com/Fernandespilot/Fernandespilot/cards/repo-CriptografiaRSA.svg" />
   </a>
   <a href="https://github.com/Fernandespilot/ConcursAI">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Fernandespilot&repo=ConcursAI&theme=radical" />
+    <img src="https://raw.githubusercontent.com/Fernandespilot/Fernandespilot/cards/repo-ConcursAI.svg" />
   </a>
 </div>
 
