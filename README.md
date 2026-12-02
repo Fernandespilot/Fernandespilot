@@ -93,11 +93,15 @@
 
 ![NASA Space Apps](https://img.shields.io/badge/NASA%20Space%20Apps%202025-Global%20Nominee-0B3D91?style=for-the-badge&logo=nasa&logoColor=white)
 ![HackaMT](https://img.shields.io/badge/HackaMT-Pr%C3%AAmio%20de%20Supera%C3%A7%C3%A3o-FF6F00?style=for-the-badge&logo=devpost&logoColor=white)
+![ALMT Moção de Aplauso](https://img.shields.io/badge/ALMT-Mo%C3%A7%C3%A3o%20de%20Aplauso%202020-1B5E20?style=for-the-badge)
+![ALMT Moção de Louvor](https://img.shields.io/badge/ALMT-Mo%C3%A7%C3%A3o%20de%20Louvor%202020-1B5E20?style=for-the-badge)
 
 </div>
 
 - 🚀 **Global Nominee — NASA Space Apps Challenge 2025**: projeto indicado globalmente na maior maratona de inovação da NASA
 - 🏆 **Prêmio de Superação — HackaMT**: reconhecimento pela resiliência e resolução de problemas em maratona hackathon
+- 🏛️ **Moção de Aplauso — Assembleia Legislativa de Mato Grosso (2020)**: homenagem pelo Hacker Hero
+- 🏛️ **Moção de Louvor — Assembleia Legislativa de Mato Grosso (2020)**: reconhecimento oficial da ALMT
 
 ---
 
