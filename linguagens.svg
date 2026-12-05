@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="200" viewBox="0 0 300 200" role="img" aria-label="Linguagens mais usadas">
+<style>text{font-family:'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif} .t{font:600 18px 'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif;fill:#fe428e} .l{font:600 14px 'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif;fill:#a9fef7} .s{font:400 12px 'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif;fill:#a9fef7}</style>
+<rect x="0.5" y="0.5" rx="4.5" width="299" height="199" fill="#141321" stroke="#e4e2e2" stroke-opacity="0"/>
+<text x="25" y="35" class="t">Linguagens mais usadas</text>
+<g transform="translate(25,55)"><mask id="m"><rect width="250" height="8" rx="4" fill="#fff"/></mask><g mask="url(#m)"><rect x="0.00" y="0" width="127.35" height="8" fill="#3572A5"/><rect x="127.35" y="0" width="81.00" height="8" fill="#e34c26"/><rect x="208.35" y="0" width="22.19" height="8" fill="#3178c6"/><rect x="230.54" y="0" width="8.56" height="8" fill="#f1e05a"/><rect x="239.10" y="0" width="5.66" height="8" fill="#663399"/><rect x="244.76" y="0" width="2.35" height="8" fill="#00B4AB"/><rect x="247.11" y="0" width="1.90" height="8" fill="#C1F12E"/><rect x="249.01" y="0" width="0.54" height="8" fill="#89e051"/><rect x="249.56" y="0" width="0.32" height="8" fill="#427819"/><rect x="249.87" y="0" width="0.13" height="8" fill="#384d54"/></g></g>
+<g transform="translate(25,80)"><g transform="translate(0, 0)"><circle cx="5" cy="6" r="5" fill="#3572A5"/>
+  <text x="15" y="10" class="s">Python 50.9%</text></g>
+<g transform="translate(135, 0)"><circle cx="5" cy="6" r="5" fill="#e34c26"/>
+  <text x="15" y="10" class="s">HTML 32.4%</text></g>
+<g transform="translate(0, 22)"><circle cx="5" cy="6" r="5" fill="#3178c6"/>
+  <text x="15" y="10" class="s">TypeScript 8.9%</text></g>
+<g transform="translate(135, 22)"><circle cx="5" cy="6" r="5" fill="#f1e05a"/>
+  <text x="15" y="10" class="s">JavaScript 3.4%</text></g>
+<g transform="translate(0, 44)"><circle cx="5" cy="6" r="5" fill="#663399"/>
+  <text x="15" y="10" class="s">CSS 2.3%</text></g>
+<g transform="translate(135, 44)"><circle cx="5" cy="6" r="5" fill="#00B4AB"/>
+  <text x="15" y="10" class="s">Dart 0.9%</text></g>
+<g transform="translate(0, 66)"><circle cx="5" cy="6" r="5" fill="#C1F12E"/>
+  <text x="15" y="10" class="s">Batchfile 0.8%</text></g>
+<g transform="translate(135, 66)"><circle cx="5" cy="6" r="5" fill="#89e051"/>
+  <text x="15" y="10" class="s">Shell 0.2%</text></g>
+<g transform="translate(0, 88)"><circle cx="5" cy="6" r="5" fill="#427819"/>
+  <text x="15" y="10" class="s">Makefile 0.1%</text></g>
+<g transform="translate(135, 88)"><circle cx="5" cy="6" r="5" fill="#384d54"/>
+  <text x="15" y="10" class="s">Dockerfile 0.1%</text></g></g>
+</svg>
